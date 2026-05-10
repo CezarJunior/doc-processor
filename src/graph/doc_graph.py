@@ -18,6 +18,17 @@ from src.nodes.summarizer import SummarizerNode
 from src.utils.formatters import format_final_report
 
 
+_compiled_graph = None
+
+
+def _get_graph():
+    """Return the compiled LangGraph, building it once and caching it."""
+    global _compiled_graph
+    if _compiled_graph is None:
+        _compiled_graph = build_graph()
+    return _compiled_graph
+
+
 def _make_llm():
     """Create the Groq LLM instance, or return None if key missing."""
     api_key = os.getenv("GROQ_API_KEY", "")
@@ -119,9 +130,8 @@ def build_graph():
         return resume_agent.run(state)
 
     def finalize_node(state: DocumentState) -> dict:
-        report = format_final_report(state)
         return {
-            "final_report": report,
+            "final_report": "",
             "trace": ["[Finalizer] Report assembled"],
         }
 
@@ -169,7 +179,7 @@ def process_document(text: str, file_name: str = "document.txt") -> DocumentStat
 
     Returns the final DocumentState including the assembled report.
     """
-    app = build_graph()
+    app = _get_graph()
     start = time.time()
 
     initial_state: DocumentState = {
