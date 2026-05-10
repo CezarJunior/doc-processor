@@ -29,6 +29,7 @@ class ExtractorNode:
             f"Document:\n{raw_text[:3000]}"
         )
 
+        content: str = ""
         entities: dict = {}
         try:
             response = self.llm.invoke([HumanMessage(content=prompt)])
@@ -42,7 +43,7 @@ class ExtractorNode:
         except (json.JSONDecodeError, Exception):
             # Regex fallback: try to grab JSON object from response
             try:
-                match = re.search(r"\{.*\}", content, re.DOTALL)  # type: ignore[possibly-undefined]
+                match = re.search(r"\{.*\}", content, re.DOTALL)
                 if match:
                     entities = json.loads(match.group())
             except Exception:
