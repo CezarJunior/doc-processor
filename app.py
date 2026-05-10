@@ -111,7 +111,7 @@ def process_handler(
     except Exception as exc:
         tb = traceback.format_exc()
         err_report = f"# Processing Error\n\n```\n{tb}\n```"
-        return f"Error: {exc}", err_report, "error", 0.0, history or []
+        return f"Error: {exc}", err_report, "unknown", 0.0, history or []
 
     trace = state.get("trace", [])
     trace_text = "\n".join(f"  {step}" for step in trace)
