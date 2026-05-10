@@ -14,24 +14,10 @@ class LlamaIndexSummarizer:
     def __init__(self) -> None:
         self._llm = None
         self._embed_model = None
+        # LlamaIndex path is disabled: Settings.llm=None activates MockLLM
+        # which returns raw prompts instead of actual summaries. Always use
+        # the Groq fallback (_groq_summarize) for correct output.
         self._ready = False
-        self._init_llamaindex()
-
-    def _init_llamaindex(self) -> None:
-        try:
-            from llama_index.core import Settings
-            from llama_index.embeddings.huggingface import HuggingFaceEmbedding
-
-            from src.config import EMBED_MODEL
-
-            embed = HuggingFaceEmbedding(model_name=EMBED_MODEL)
-            Settings.embed_model = embed
-            # Use no LLM for pure summarization — rely on tree summarize
-            Settings.llm = None
-            self._embed_model = embed
-            self._ready = True
-        except Exception:
-            self._ready = False
 
     def summarize(
         self,
@@ -41,23 +27,8 @@ class LlamaIndexSummarizer:
         if not text.strip():
             return "No content to summarize."
 
-        if self._ready:
-            try:
-                return self._llamaindex_summarize(text, query)
-            except Exception:
-                pass
-
-        # Fallback: Groq direct summarization
+        # Always use Groq-based summarization (LlamaIndex path disabled)
         return self._groq_summarize(text, query)
-
-    def _llamaindex_summarize(self, text: str, query: str) -> str:
-        from llama_index.core import Document, SummaryIndex
-
-        doc = Document(text=text)
-        index = SummaryIndex.from_documents([doc])
-        query_engine = index.as_query_engine(response_mode="tree_summarize")
-        response = query_engine.query(query)
-        return str(response).strip()
 
     def _groq_summarize(self, text: str, query: str) -> str:
         api_key = os.getenv("GROQ_API_KEY", "")
