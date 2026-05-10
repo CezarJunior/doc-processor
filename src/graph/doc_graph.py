@@ -102,6 +102,11 @@ def build_graph():
             }
 
     def summarize_node(state: DocumentState) -> dict:
+        if state.get("error"):
+            return {
+                "summary": "Skipped due to pipeline error.",
+                "trace": ["[Summarizer] Skipped — pipeline error"],
+            }
         try:
             return summarizer_node.run(state)
         except Exception as exc:
