@@ -31,8 +31,9 @@ class ClassifierNode:
             content = response.content.strip()
 
             # Strip markdown fences if present
-            content = re.sub(r"^```[a-z]*\n?", "", content)
-            content = re.sub(r"\n?```$", "", content)
+            fence_match = re.search(r"```(?:[a-z]*)?\n?([\s\S]*?)```", content)
+            if fence_match:
+                content = fence_match.group(1).strip()
 
             data = json.loads(content)
             doc_type = data.get("type", "report").lower().strip()
