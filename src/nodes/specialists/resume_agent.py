@@ -78,7 +78,12 @@ class ResumeAgent:
         else:
             gaps.append("Education background not clear")
 
-        if languages_str != "Not specified" and len(languages) > 1 if isinstance(languages, list) else False:
+        is_multilingual = (
+            isinstance(languages, list)
+            and len(languages) > 1
+            and languages_str != "Not specified"
+        )
+        if is_multilingual:
             strengths.append(f"Multilingual: {languages_str}")
 
         if not strengths:
