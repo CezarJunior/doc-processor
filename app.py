@@ -32,22 +32,16 @@ def _read_file(path: str | Path) -> str:
     suffix = path.suffix.lower()
 
     if suffix == ".pdf":
-        try:
-            from pypdf import PdfReader
+        from pypdf import PdfReader
 
-            reader = PdfReader(str(path))
-            return "\n".join(page.extract_text() or "" for page in reader.pages)
-        except Exception as exc:
-            return f"[PDF read error: {exc}]"
+        reader = PdfReader(str(path))
+        return "\n".join(page.extract_text() or "" for page in reader.pages)
 
     if suffix == ".docx":
-        try:
-            from docx import Document
+        from docx import Document
 
-            doc = Document(str(path))
-            return "\n".join(p.text for p in doc.paragraphs)
-        except Exception as exc:
-            return f"[DOCX read error: {exc}]"
+        doc = Document(str(path))
+        return "\n".join(p.text for p in doc.paragraphs)
 
     # Plain text / markdown
     return path.read_text(encoding="utf-8", errors="replace")
