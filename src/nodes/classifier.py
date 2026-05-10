@@ -36,7 +36,7 @@ class ClassifierNode:
 
             data = json.loads(content)
             doc_type = data.get("type", "report").lower().strip()
-            confidence = float(data.get("confidence", 0.5))
+            confidence = max(0.0, min(1.0, float(data.get("confidence", 0.5))))
             reasoning = data.get("reasoning", "")
         except (json.JSONDecodeError, Exception):
             # Regex fallback
@@ -53,7 +53,7 @@ class ClassifierNode:
                 r'"confidence"\s*:\s*([\d.]+)', content_raw, re.IGNORECASE
             )
             doc_type = type_match.group(1).lower().strip() if type_match else "report"
-            confidence = float(conf_match.group(1)) if conf_match else 0.5
+            confidence = max(0.0, min(1.0, float(conf_match.group(1)))) if conf_match else 0.5
             reasoning = "parsed via regex fallback"
 
         # Ensure valid type
