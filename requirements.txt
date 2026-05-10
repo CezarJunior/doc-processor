@@ -1,22 +1,23 @@
 # LLM
-langchain-groq
-langchain-core
-langgraph
+langchain-groq>=0.2.0
+langchain-core>=0.3.0
+langgraph>=0.2.0
 
 # LlamaIndex (summarization only — no vector store)
-llama-index-core
-llama-index-embeddings-huggingface
+llama-index-core>=0.10.0
+llama-index-embeddings-huggingface>=0.2.0
 
 # Embeddings
-sentence-transformers
+sentence-transformers>=3.0.0
 
 # Document loading
 pypdf>=4.0.0
 python-docx
+duckduckgo-search>=6.3.0
 
 # UI
-gradio==5.29.0
+gradio>=5.29.0
 
 # Utils
-python-dotenv
+python-dotenv>=1.0.0
 pydantic>=2.7.0
