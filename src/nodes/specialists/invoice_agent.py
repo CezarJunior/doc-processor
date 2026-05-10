@@ -48,7 +48,11 @@ class InvoiceAgent:
                 + "\n".join(table_rows)
             )
         else:
-            items_table = "| No line items extracted | — | — | — |"
+            items_table = (
+                "| Description | Qty | Unit Price | Total |\n"
+                "|-------------|-----|-----------|-------|\n"
+                "| No line items extracted | — | — | — |"
+            )
 
         # Validation checks
         required = {
