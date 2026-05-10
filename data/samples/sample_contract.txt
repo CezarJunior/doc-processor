@@ -1,0 +1,73 @@
+SERVICE AGREEMENT
+
+This Service Agreement ("Agreement") is entered into as of January 15, 2024 ("Effective Date")
+by and between:
+
+TechCorp Ltd., a corporation organized under the laws of Delaware, United States,
+with principal offices at 1200 Innovation Drive, Suite 400, San Francisco, CA 94105
+("Service Provider")
+
+AND
+
+DataSolutions Inc., a corporation organized under the laws of New York, United States,
+with principal offices at 350 Fifth Avenue, Floor 28, New York, NY 10118
+("Client")
+
+WHEREAS, Service Provider desires to provide certain IT consulting services to Client,
+and Client desires to obtain such services from Service Provider.
+
+1. SERVICES
+   Service Provider shall deliver IT consulting services including software architecture
+   review, cloud migration planning, security audits, and technical team mentorship.
+
+2. TERM
+   This Agreement shall commence on January 15, 2024 and shall expire on January 14, 2025,
+   unless earlier terminated in accordance with Section 8.
+
+3. COMPENSATION
+   Client shall pay Service Provider a total contract value of USD $50,000, payable in
+   monthly installments of USD $4,166.67 on the first business day of each month.
+   Late payments shall accrue interest at 1.5% per month.
+
+4. CONFIDENTIALITY
+   Each party agrees to maintain in strict confidence all Confidential Information received
+   from the other party and shall not disclose such information to any third party without
+   prior written consent. This obligation survives termination for a period of 3 years.
+
+5. INTELLECTUAL PROPERTY
+   All work product, deliverables, and documentation produced under this Agreement shall
+   be considered work-for-hire and shall remain the exclusive property of Client upon
+   full payment of all fees.
+
+6. OBLIGATIONS OF SERVICE PROVIDER
+   - Assign a dedicated project manager to the engagement
+   - Deliver monthly progress reports by the 5th of each month
+   - Maintain professional liability insurance of no less than $2,000,000
+   - Comply with all applicable data protection regulations including GDPR and CCPA
+
+7. OBLIGATIONS OF CLIENT
+   - Provide timely access to systems, personnel, and documentation
+   - Designate a primary point of contact within 5 business days of execution
+   - Approve or reject deliverables within 10 business days of submission
+
+8. TERMINATION
+   Either party may terminate this Agreement upon 30 days written notice.
+   Client may terminate immediately for cause if Service Provider materially breaches
+   this Agreement and fails to cure such breach within 15 days of written notice.
+
+9. LIMITATION OF LIABILITY
+   Neither party shall be liable for indirect, incidental, or consequential damages.
+   Service Provider's total liability shall not exceed the total fees paid in the
+   preceding 3 months.
+
+10. GOVERNING LAW AND JURISDICTION
+    This Agreement shall be governed by the laws of the State of Delaware.
+    Any disputes shall be resolved through binding arbitration in San Francisco, CA.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+TechCorp Ltd.                           DataSolutions Inc.
+By: _______________________             By: _______________________
+Name: Sarah Mitchell                    Name: Robert Chen
+Title: CEO                              Title: CTO
+Date: January 15, 2024                  Date: January 15, 2024

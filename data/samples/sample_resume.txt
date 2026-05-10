@@ -1,0 +1,61 @@
+LUCAS ANDRADE
+Senior Data Engineer
+lucas.andrade@email.com | +1 (415) 555-0174 | San Francisco, CA
+LinkedIn: linkedin.com/in/lucas-andrade-data | GitHub: github.com/lucasandrade-de
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROFESSIONAL SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Senior Data Engineer with 6 years of experience designing and operating large-scale
+data pipelines, real-time streaming architectures, and distributed data platforms.
+Strong background in building reliable, cost-efficient data infrastructure serving
+analytics, ML, and business intelligence teams in high-growth startups and enterprises.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TECHNICAL SKILLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Languages:    Python, SQL, Scala, Bash
+Streaming:    Apache Kafka, Apache Flink, Spark Streaming
+Batch:        Apache Spark, Apache Airflow, dbt
+Warehouses:   Snowflake, BigQuery, Redshift, DeltaLake
+Orchestration: Airflow, Prefect, Dagster
+Cloud:        AWS (EMR, Glue, S3, Lambda), GCP (Dataflow, Pub/Sub), Azure
+Infra/DevOps: Terraform, Docker, Kubernetes, GitHub Actions
+Monitoring:   Datadog, Grafana, OpenTelemetry
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROFESSIONAL EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Senior Data Engineer | Stripe Inc. | San Francisco, CA | Mar 2022 – Present
+- Lead architect for Stripe's real-time transaction data platform processing 2.5M events/sec
+- Reduced pipeline latency from 4 minutes to 18 seconds by migrating from Spark batch to Flink
+- Mentored 5 junior engineers; established data quality standards adopted org-wide
+- Designed dbt-based transformation layer serving 60+ downstream analytics models
+- Cost optimization initiative saved $420K/year in cloud compute costs
+
+Data Engineer II | Lyft Inc. | San Francisco, CA | Jun 2020 – Feb 2022
+- Built and maintained ETL pipelines ingesting 80GB+ daily from 15 operational databases
+- Implemented data lineage tracking using Apache Atlas, reducing incident MTTR by 40%
+- Led migration from legacy Hadoop cluster to Snowflake, supporting 200+ BI dashboards
+- Collaborated with ML Platform team to build feature store serving 12 production models
+
+Data Engineer I | HealthTech Startup | Boston, MA | Aug 2018 – May 2020
+- Developed Python-based ingestion pipelines for EHR data (FHIR compliance)
+- Built Airflow DAGs for daily patient data reconciliation across 3 data sources
+- Implemented HIPAA-compliant data masking and access control framework
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EDUCATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+B.S. Computer Science — Boston University | 2018
+Relevant Coursework: Distributed Systems, Database Systems, Algorithms, ML Fundamentals
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CERTIFICATIONS & LANGUAGES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+AWS Certified Data Analytics – Specialty (2023)
+Google Professional Data Engineer (2022)
+Databricks Certified Associate Developer for Apache Spark
+
+Languages: English (Native), Portuguese (Native), Spanish (Conversational)

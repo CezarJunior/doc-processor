@@ -1,0 +1,43 @@
+From: Amanda Foster <a.foster@partnersolutions.com>
+To: David Nguyen <d.nguyen@buildtech.io>
+CC: Project PMO <pmo@buildtech.io>
+Subject: Project Atlas — Timeline Update Request & Resource Alignment
+Date: October 28, 2024
+Priority: Medium
+
+Hi David,
+
+I hope this message finds you well. I'm writing to follow up on the Project Atlas
+initiative, which we last discussed during the October 14th steering committee meeting.
+
+As we approach the end of Q4, our executive team has requested an updated project
+timeline to incorporate into the annual planning cycle. Specifically, we need clarity
+on two areas that have been flagged as potential bottlenecks:
+
+1. The data migration phase (originally scheduled for November 15–30) — our
+   infrastructure team has raised concerns about the current environment readiness.
+   Could you confirm whether the migration window is still feasible or if we need
+   to explore a January 2025 alternative?
+
+2. The UAT (User Acceptance Testing) sign-off process — we currently have 14 test
+   scenarios pending review from your QA team. We need these resolved before we
+   can proceed to the production cutover.
+
+Action items we'd like to request from your side:
+- Provide an updated project Gantt chart by November 5, 2024
+- Confirm the data migration go/no-go decision by October 31, 2024
+
+On our end, we have mobilized an additional two business analysts to support the
+UAT effort and can have them available starting November 1st.
+
+Please let me know if a quick 30-minute call this week would be helpful to align
+on next steps. I'm available Thursday or Friday afternoon (EST).
+
+Looking forward to your response.
+
+Best regards,
+
+Amanda Foster
+Senior Project Manager | Partner Solutions Group
+Direct: +1 (617) 555-0193
+LinkedIn: linkedin.com/in/amandafoster-pm

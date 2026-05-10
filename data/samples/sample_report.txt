@@ -1,0 +1,80 @@
+NEXUS RETAIL GROUP
+Q3 2024 SALES PERFORMANCE REPORT
+Prepared by: Analytics & Strategy Division
+Author: Jennifer Walsh, VP of Sales Operations
+Report Date: October 15, 2024
+Period Covered: July 1 – September 30, 2024
+Classification: Internal — Confidential
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXECUTIVE SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q3 2024 delivered record quarterly revenue of $4.2M, representing an 18% increase
+year-over-year and a 7% increase quarter-over-quarter. The strong performance was
+driven primarily by the e-commerce channel expansion and the launch of the Premium
+Membership Program in August 2024.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+KEY PERFORMANCE METRICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Metric                        Q3 2024         Q3 2023         YoY Change
+─────────────────────────────────────────────────────────────────────────
+Total Revenue                 $4,200,000      $3,559,322      +18.0%
+Gross Margin                  42.3%           38.1%           +4.2pp
+New Customers Acquired        1,847           1,203           +53.5%
+Customer Retention Rate       78.4%           71.2%           +7.2pp
+Average Order Value (AOV)     $127.40         $108.90         +17.0%
+E-Commerce Revenue Share      61%             44%             +17pp
+Net Promoter Score (NPS)      67              52              +15pts
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+KEY FINDINGS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Finding 1: E-Commerce Channel Outperforms Projections
+The digital channel achieved $2.56M in revenue, exceeding the Q3 target by 22%.
+Mobile purchases accounted for 67% of online orders, up from 48% in Q3 2023.
+The new mobile app (launched June 2024) showed a 3.2x higher conversion rate
+compared to mobile web browsers.
+
+Finding 2: Premium Membership Program Shows Strong Early Adoption
+The Premium Membership Program, launched August 12, 2024, enrolled 4,312 members
+in its first 7 weeks — exceeding the 90-day target of 3,500 members by 23%.
+Premium members generate 2.8x higher AOV and show 91% retention vs 78% overall.
+
+Finding 3: Regional Performance Disparity Requires Attention
+The Southeast region underperformed by 14% versus target ($680K vs $790K projected).
+Root cause analysis indicates supply chain disruptions impacting 3 distribution
+centers in the region during August. The North and West regions offset this shortfall,
+delivering combined revenue 9% above their respective targets.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+RECOMMENDATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Recommendation 1: Accelerate Mobile App Feature Development
+Allocate an additional $180K in Q4 2024 to the mobile engineering team to
+implement push notification campaigns and one-click reorder functionality.
+Projected impact: +8% increase in repeat purchase rate.
+
+Recommendation 2: Expand Premium Membership Benefits
+Introduce exclusive early-access product launches and free 2-day shipping for
+Premium members. Survey data shows these are the top two requested features (68%).
+Projected impact: Increase Premium membership to 10,000 by Q2 2025.
+
+Recommendation 3: Resolve Southeast Supply Chain Issues
+Engage a secondary logistics partner for the Southeast region distribution centers
+before the Q4 holiday peak. Estimated cost: $45K one-time onboarding.
+Risk of inaction: potential $1.2M revenue exposure during peak season.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OUTLOOK: Q4 2024 FORECAST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q4 2024 Revenue Target: $5.1M (projected +21% vs Q4 2023)
+Primary Growth Drivers: Holiday campaign, Premium upsells, Southeast recovery
+Risk Factors: Supply chain disruptions, competitive pricing pressure
+
+Report prepared by Analytics & Strategy Division
+Reviewed by: Marcus Thompson, CFO
+Distribution: Executive Leadership, Regional VPs, Board of Directors

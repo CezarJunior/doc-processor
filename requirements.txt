@@ -1,0 +1,22 @@
+# LLM
+langchain-groq
+langchain-core
+langgraph
+
+# LlamaIndex (summarization only — no vector store)
+llama-index-core
+llama-index-embeddings-huggingface
+
+# Embeddings
+sentence-transformers
+
+# Document loading
+pypdf>=4.0.0
+python-docx
+
+# UI
+gradio==5.29.0
+
+# Utils
+python-dotenv
+pydantic>=2.7.0

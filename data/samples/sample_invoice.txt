@@ -1,0 +1,61 @@
+INVOICE
+
+CloudServices Pro                                    INVOICE #: INV-2024-0892
+789 Cloud Avenue, Suite 200                          DATE: November 1, 2024
+Austin, TX 78701                                     DUE DATE: December 1, 2024
+contact@cloudservicespro.com
+Tax ID: 84-1234567
+
+BILL TO:
+Acme Corporation
+456 Business Park Drive
+Chicago, IL 60601
+accounts@acmecorp.com
+Attn: Finance Department
+
+----------------------------------------------------------------------
+DESCRIPTION OF SERVICES — October 2024
+----------------------------------------------------------------------
+
+LINE ITEMS:
+
+1. Cloud Storage — Enterprise Plan (1TB)
+   Tier: Enterprise | Period: Oct 1–Oct 31, 2024
+   Quantity: 1 month
+   Unit Price: $1,200.00
+   Total: $1,200.00
+
+2. API Access — Premium Tier (10M calls/month)
+   Endpoints: REST + GraphQL | SLA: 99.9% uptime
+   Quantity: 1 month
+   Unit Price: $800.00
+   Total: $800.00
+
+3. Dedicated Support Plan — Business Hours (8am–6pm EST)
+   Response SLA: 4 hours | Includes: 5 incident tickets
+   Quantity: 1 month
+   Unit Price: $500.00
+   Total: $500.00
+
+----------------------------------------------------------------------
+
+                                   SUBTOTAL:          $2,500.00
+                                   TAX (0%):              $0.00
+                                   TOTAL DUE:         $2,500.00
+
+CURRENCY: USD
+
+PAYMENT TERMS: Net 30
+
+PAYMENT METHODS ACCEPTED:
+  - Bank Transfer: Routing 021000021 | Account 4567890123
+  - Check payable to: CloudServices Pro
+  - Online: pay.cloudservicespro.com/INV-2024-0892
+
+NOTES:
+This invoice covers services rendered for the month of October 2024 as per
+the Master Services Agreement dated March 1, 2024 (MSA-2024-ACME-001).
+Please reference invoice number INV-2024-0892 on all payments.
+Late payments are subject to a 2% monthly finance charge.
+
+Thank you for your business!
